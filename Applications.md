@@ -65,3 +65,6 @@ Relies on ability to bridge Web2 and Web3 world, for example, using PDFs with Do
 ### Web3 Vampire Attacks
 
 token to user X if they perform action Z
+
+## References
+[47 use cases to save humanity](https://azt3c-st.webflow.io/blog/can-blockchains-and-zero-knowledge-help-humanity-survive-47-real-world-use-cases?utm_source=substack&utm_medium=email)
