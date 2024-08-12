@@ -13,7 +13,7 @@ mindmap
 
 # Introduction
 
-This wiki aims †o present a live overview of the technology and application landscape. Throughout this document, we use the computational framework from [SoK: Programmable Privacy in Distributed Systems](https://eprint.iacr.org/2024/982.pdf) which is outlined above.
+This wiki aims to present a live overview of the technology and application landscape. Throughout this document, we use the computational framework from [SoK: Programmable Privacy in Distributed Systems](https://eprint.iacr.org/2024/982.pdf) which is outlined above.
 
 # Contact
 
