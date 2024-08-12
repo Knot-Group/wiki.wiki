@@ -13,8 +13,8 @@ mindmap
 
 # Introduction
 
-This document presents an overview of trust infrastructure technology and application landscape. Throughout this document, we use the computational framework from [SoK: Programmable Privacy in Distributed Systems](https://eprint.iacr.org/2024/982.pdf).
+This wiki aims †o present a live overview of the technology and application landscape. Throughout this document, we use the computational framework from [SoK: Programmable Privacy in Distributed Systems](https://eprint.iacr.org/2024/982.pdf) which is outlined above.
 
 # Contact
 
-This is an internal document put together by Goblin Oats and grjte we are sharing with our friends. If you are a friend of a friend and would like to get in touch or contribute to this document then please reach out to [Tonk](https://tonk.gg).
+The Knot-Group is headed by Goblin Oats, grjte and their friends. If you are a friend of a friend and would like to get in touch then please reach out to [Tonk](https://tonk.xyz).
