@@ -1,5 +1,3 @@
-# Open Questions
-
 - The proofs we generate are a snapshot in time, but often we are more interested in mutations and up-to-date data. How do we keep our data fresh and propagate updates?
 - How can we improve the UX of Trust Infrastructure?
     - ZKEmail copy and paste raw data
