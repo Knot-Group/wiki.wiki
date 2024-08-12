@@ -48,6 +48,6 @@ mindmap
 - Onchain Data
 - PDFs via [Docusign](https://www.docusign.com/how-it-works/electronic-signature/digital-signature/digital-signature-faq)
 
-### References
+## References
 
 https://github.com/cursive-team/stuff-with-signatures?tab=readme-ov-file
