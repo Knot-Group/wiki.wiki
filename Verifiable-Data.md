@@ -1,4 +1,4 @@
-## Verifiable Data
+## Definition
 
 Verifiable data is data that is attested to by a known and trusted source. It provides a cryptographic guarantee (usually a digital signature) that it has not been modified since leaving the source. Sources of verifiable data can be anything from a government (electronic ID) to an individual to a device.
 
@@ -15,6 +15,8 @@ mindmap
      ("PDFs via Docusign")
      ("Camera Files")
 ```
+
+## Sources of Verifiable Data
 
 - [Apple’s App Attest](https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity)
 - Camera Files
