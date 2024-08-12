@@ -1,4 +1,4 @@
-Anatomy of a Trust Infrastructure Application
+Welcome to the Knot Group Wiki on Trust Infrastructure, Programmable Cryptography and other Advanced Decentralisation Technologies too.
 
 ```mermaid
 mindmap
