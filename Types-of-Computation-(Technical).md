@@ -144,9 +144,3 @@ mindmap
 ```
 
 ### References
-
-# Applications and Protocols
-
-## Primitives, Tools and Platforms
-
-### [Semaphore](https://semaphore.pse.dev/)
